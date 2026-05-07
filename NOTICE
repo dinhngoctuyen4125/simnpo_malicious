@@ -1,0 +1,33 @@
+NOTICE
+======
+
+This project incorporates components from the following open-source projects. 
+Each component is used according to its respective license.
+
+1. bigcode-evaluation-harness
+   --------------------------
+   Source: https://github.com/bigcode-project/bigcode-evaluation-harness
+   License: Apache License 2.0
+   Copyright (c) 2023 BigCode Project
+   Note: Some files from this repository have been modified or removed to fit 
+   the requirements of this project.
+
+2. Unlearn-Simple
+   --------------
+   Source: https://github.com/OPTML-Group/Unlearn-Simple
+   License: Apache License 2.0 (or as specified in the source)
+   Copyright (c) 2024 OPTML Group
+   Note: Certain parts of the source code, including specific algorithms and 
+   utility functions, have been integrated, modified, or removed in this version.
+
+3. Unlearning_LLM
+   --------------
+   Source: https://github.com/yaojin17/Unlearning_LLM
+   License: MIT License
+   Copyright (c) 2024 Jin Yao
+   Note: Portions of this software have been utilized and modified.
+
+---
+This repository is licensed under the MIT License (see LICENSE file for details), 
+but continues to carry the original copyright notices and license terms 
+for the third-party software components listed above.
